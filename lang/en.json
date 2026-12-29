@@ -1,0 +1,48 @@
+{
+  "TOM": {
+    "ModuleTitle": "Theater of Mind Image Transition",
+    "Tabs": {
+      "Scenes": "Scene Images",
+      "Tiles": "Tile Images"
+    },
+    "Buttons": {
+      "AddImage": "Add Image",
+      "AddFolder": "Import Folder",
+      "DeleteImage": "Delete Image",
+      "Apply": "Apply",
+      "MakeVisible": "Make Visible",
+      "MakeInvisible": "Make Invisible",
+      "AddFavorite": "Add to Favorites",
+      "RemoveFavorite": "Remove from Favorites"
+    },
+    "Panels": {
+      "NoActiveScene": "No active scene loaded.",
+      "ActiveBackground": "Active Background",
+      "ActiveTileTexture": "Active Tile Image"
+    },
+    "Settings": {
+      "PreviewPosition": {
+        "Name": "Preview Position",
+        "Hint": "Where the floating image preview should appear.",
+        "Choices": {
+          "RightEdge": "Right edge of the module window",
+          "FollowMouse": "Follow the mouse cursor"
+        }
+      },
+      "PreviewSize": {
+        "Name": "Preview Size",
+        "Hint": "Length in pixels of the longest side of the preview image."
+      },
+      "TransitionDuration": {
+        "Name": "Transition Duration",
+        "Hint": "Transition duration in milliseconds."
+      }
+    },
+    "Notifications": {
+      "NoImagesInFolder": "No valid image files found in the selected folder.",
+      "ImagesImported": "Successfully imported {count} new images.",
+      "NoNewImages": "All images in this folder are already in the list.",
+      "FolderImportFailed": "Failed to read or import the selected folder."
+    }
+  }
+}
